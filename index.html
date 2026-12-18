@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>영상 프롬프트 모음 — AI 영상 프롬프트 아카이브</title>
+<meta name="description" content="vflow 아카이브의 AI 영상 프롬프트를 한국어 요약과 함께 검색·필터링하는 사이트. 모델·카테고리·카메라 무브별 탐색, 원본 프롬프트 링크 제공.">
+<link rel="canonical" href="https://prompts.zestfulpulse.com/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#111827">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="영상 프롬프트 모음">
+<meta property="og:title" content="영상 프롬프트 모음 — AI 영상 프롬프트 아카이브">
+<meta property="og:description" content="AI 영상 프롬프트 1,519개를 한국어 요약과 함께 검색·필터링하세요. 모델·카테고리·카메라 무브별 탐색과 원본 프롬프트 링크 제공.">
+<meta property="og:url" content="https://prompts.zestfulpulse.com/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="영상 프롬프트 모음 — AI 영상 프롬프트 아카이브">
+<meta name="twitter:description" content="AI 영상 프롬프트 1,519개를 한국어 요약과 함께 검색·필터링하세요.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">ZESTFULPULSE · AI VIDEO PROMPT ARCHIVE</p>
+    <h1>영상 프롬프트 모음</h1>
+    <p class="lead">고퀄리티 AI 영상 프롬프트 아카이브 <a href="https://vflow.live/creators/" target="_blank" rel="noopener">vflow</a>의 공개 프롬프트를 한국어 요약과 함께 모았습니다. 카드에서 원본으로 이동해 프롬프트 전문을 복사할 수 있어요.</p>
+    <div class="stats" id="stats"></div>
+    <p class="source">출처: <a href="https://x.com/VibeEverything/status/2133574368341246253" target="_blank" rel="noopener">@VibeEverything 스레드</a> · <a href="https://vflow.live/" target="_blank" rel="noopener">vflow.live</a> · 각 프롬프트의 권리는 원작자에게 있습니다. 한국어 요약은 메타데이터 기반 자동 요약입니다.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <nav class="tabs">
+    <button id="tab-prompts" class="tab on" type="button">프롬프트</button>
+    <button id="tab-creators" class="tab" type="button">크리에이터 TOP 60</button>
+  </nav>
+
+  <section id="view-prompts">
+    <div class="controls">
+      <input id="q" type="search" placeholder="검색 — 한국어 요약·제목·크리에이터 (예: 고양이, 패션, 드론)" autocomplete="off">
+      <select id="f-model" aria-label="모델 필터"><option value="">모델 전체</option></select>
+      <select id="f-category" aria-label="카테고리 필터"><option value="">카테고리 전체</option></select>
+      <select id="f-camera" aria-label="카메라 필터"><option value="">카메라 전체</option></select>
+      <select id="sort" aria-label="정렬">
+        <option value="newest">최신순</option>
+        <option value="oldest">오래된순</option>
+        <option value="title">제목순</option>
+        <option value="duration">길이순</option>
+      </select>
+      <button id="fav-only" class="chip" type="button" aria-pressed="false">★ 즐겨찾기만</button>
+    </div>
+    <p class="count" id="count">불러오는 중…</p>
+    <div class="grid" id="grid"></div>
+    <div class="more"><button id="more" type="button">더 보기</button></div>
+  </section>
+
+  <section id="view-creators" hidden>
+    <p class="count">검증된 프롬프트 5개 이상인 크리에이터 458명 중 상위 60명 (vflow 기준)</p>
+    <div class="creators" id="creators"></div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>데이터: vflow.live 공개 색인 기준 <span id="asof"></span> 수집 · 프롬프트 전문은 각 카드의 원본 링크에서 확인하세요.</p>
+  <p><a href="https://zestfulpulse.com/">zestfulpulse.com</a>의 하위 사이트입니다.</p>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
